@@ -2,16 +2,8 @@
 
 ### Pentester | Cloud Security | DevSecOps on the side
 
-I poke around for problems and help fix them.
+I poke around for problems and help fix them 🫠
 
-```console
-$ history | tail -5
- 1337  burpsuite &             # what does this API let me do?
- 1338  nmap -sV 10.10.0.0/24   # what's listening here?
- 1339  grep -rn 's3:\*' iam/   # does this role really need s3:*?
- 1340  checkov -d .            # catch it in the PR, not in prod
- 1341  history | tail -5
-```
 
 ---
 
