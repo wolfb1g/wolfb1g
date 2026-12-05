@@ -1,24 +1,31 @@
 # Hi, I'm Yago 👋
 
-### Cloud Security | AWS | Former Penetration Tester
+### Pentester | Cloud Security | DevSecOps on the side
 
-I spent **3+ years breaking things** (web, API and infrastructure pentesting, vulnerability management).
-Now I'm focused on **securing AWS environments**: finding misconfigurations, fixing them, and building secure defaults as code.
+I poke around for problems and help fix them.
+
+```console
+$ history | tail -5
+ 1337  burpsuite &             # what does this API let me do?
+ 1338  nmap -sV 10.10.0.0/24   # what's listening here?
+ 1339  grep -rn 's3:\*' iam/   # does this role really need s3:*?
+ 1340  checkov -d .            # catch it in the PR, not in prod
+ 1341  history | tail -5
+```
 
 ---
 
 ### 🔐 What I'm working on
 
-- **AWS Secure Baseline** — a Terraform baseline for a hardened AWS account (CloudTrail, GuardDuty, Security Hub/CIS, secure S3), with Checkov and Gitleaks blocking insecure changes in every pull request.
-- **AWS Misconfiguration Auditor** — a Python (boto3) tool that scans an AWS account for common security findings and explains how to fix them.
+- **[AWS Secure Baseline](https://github.com/wolfb1g/aws-secure-baseline)** — a security baseline for an AWS account, all in Terraform: CloudTrail, GuardDuty, AWS Config, Security Hub with CIS v5 and a few guardrails on top. Every pull request goes through Checkov and Gitleaks, and there's a PR that tries to sneak in a public S3 bucket ([#19](https://github.com/wolfb1g/aws-secure-baseline/pull/19)) just to prove the pipeline says no.
 
 ---
 
-### 🧰 Skills
+### 🧰 Toolbox
 
-- **Cloud:** AWS (IAM, S3, EC2, VPC, KMS, CloudTrail, GuardDuty, Security Hub)
-- **Security:** pentest (web, API, infra), vulnerability management, least privilege, CIS benchmarks
-- **Automation:** Terraform, Python, Bash, AWS CLI, GitHub Actions
+- **Breaking:** pentest on web apps, APIs and networks
+- **Fixing:** AWS (IAM, S3, EC2, VPC, KMS, CloudTrail, GuardDuty, Security Hub), least privilege, CIS benchmarks
+- **Automating:** Terraform, Python, Bash, AWS CLI, GitHub Actions, Checkov, Gitleaks
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
@@ -28,7 +35,8 @@ Now I'm focused on **securing AWS environments**: finding misconfigurations, fix
 
 ---
 
-### 📫 Contact
+### 📫 Say hi
+
+Up for talking pentest, cloud security or why that S3 bucket really shouldn't be public?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yagosec-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yagosec)
-
